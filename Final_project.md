@@ -7,22 +7,8 @@ Technology not only brings the new things for us
 มาร่วมเก็บความทรงจำ ร้านหนังสืออิสระที่ใช่ ร้านหนังสือไตล์ที่ชอบ กับ Libreria
 ```
 
-```
-ให้สร้าง Wiki หน้าชื่อว่า Final_project เป็นหน้าหลักสำหรับอธิบายสิ่งต่าง ๆ ดังนี้
-- ความสามารถต่าง ๆ ของ app
-- การออกแบบหน้าจอ หรือ User Interface ในแต่ละหน้าของ app
-- สรุป APIs ที่ใช้งาน ประกอบไปด้วย
- - ชื่อ URL ของ
- - ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
- - ตัวอย่างของ response ของ API
-- ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
-- ใส่ Link ของไฟล์ APK
-- ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
-- Upload app ขึ้น Play Store
-```
 
-
-## ความสามารถต่าง ๆ ของ Libreria
+## Function of Libreria
 - Login ด้วย Facebook
 ```
 ไม่ต้องยุ่งยากในการจำชื่อหรือ password ใหม่ เพียงคลิกเดียวก็สามารถ Login เข้า Application ได้เลย
@@ -40,7 +26,8 @@ Technology not only brings the new things for us
 - Add Location ร้านหนังสือที่เราพบเจอได้
 ```
 โดยการเลือกพิกัดจาก Google Maps เพื่อปักหมุดสถานที่นั้นไว้ในหน้าเพิ่มรายละเอียด(Add Detail Page) ของร้านหนังสือ
-จากนั้นในหน้าโชว์รายละเอียด(Show Detail Page) จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง Google Maps เพื่อดูระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
+จากนั้นในหน้าโชว์รายละเอียด(Show Detail Page) จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง Google Maps เพื่อดูระยะทาง เส้นทาง 
+และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
 ``` 
 
 - Find Nearby Libreria ค้นหาร้านหนังสือใกล้เคียงที่อยู่ของเราได้
@@ -57,9 +44,20 @@ Technology not only brings the new things for us
 
 ## User Interface
 ```อธิบาย user inter face แต่ละหน้า```
+![Login Page](https://www.img.in.th/images/f63c6741e651b334744b984fe6cbae6c.png)
+![Logout Page](https://www.img.in.th/images/a1c3ecaa041d95142535c737b54f4c37.png)
 
+![Main Page](https://www.img.in.th/images/8b2aa18a7666370e9351cbdf7de033a0.png)
+
+![Add Detail1](https://www.img.in.th/images/d57a595848c5b67d8e1664c12554b8f1.png)
+![Add Detail2](https://www.img.in.th/images/d7f4fcbf479a0c536f0d33fd6057b952.png)
+
+![Show Detail](https://www.img.in.th/images/3d28f6154735bc8f820a0285af7af723.png)
+
+![Map](https://www.img.in.th/images/c5611e1f65acad80904c9f0dbc43026c.png)
 
 ## API
+- ชื่อ URL ของ
 - ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
 - ตัวอย่างของ response ของ API
 
@@ -144,5 +142,5 @@ mMap.addMarker(mo);
 * VID นำเสนอผล
 * ไฟล์ APK
 
-## ผลการทดสอบ
+## Testing
 * ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
