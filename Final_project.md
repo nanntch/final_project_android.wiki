@@ -26,15 +26,15 @@ Technology not only brings the new things for us
 
 - Add Location ร้านหนังสือที่เราพบเจอได้
 ```
-โดยการเลือกพิกัดจาก Google Maps เพื่อปักหมุดสถานที่นั้นไว้ในหน้าเพิ่มรายละเอียด(Add Detail Page) ของร้านหนังสือ
-จากนั้นในหน้าโชว์รายละเอียด(Show Detail Page) จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง Google Maps 
-เพื่อดูระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
+โดยการเลือกพิกัดจาก Google Maps เพื่อปักหมุดสถานที่นั้นไว้ในหน้าเพิ่มรายละเอียด(Add Detail Page) 
+ของร้านหนังสือจากนั้นในหน้าโชว์รายละเอียด(Show Detail Page) จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง 
+Google Maps เพื่อดูระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
 ``` 
 
 - Find Nearby Libreria ค้นหาร้านหนังสือใกล้เคียงที่อยู่ของเราได้
 ```
-เมื่อกดปุ่มค้นหา(Find) ที่หน้าหลัก Application จะแสดงหน้าของ Google Maps ที่ถูกปักหมุดจากร้านหนังสือทั้งหมด
-ในลิสต์สามารถบอกระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
+เมื่อกดปุ่มค้นหา(Find) ที่หน้าหลัก Application จะแสดงหน้าของ Google Maps ที่ถูกปักหมุดจากร้านหนังสือ
+ทั้งหมดในลิสต์สามารถบอกระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
 ```
 
 - Share Post/Review & Location ของร้านหนังสือไปที่ Application อื่นที่มีอยู่ใน device ของผู้ใช้ได้
@@ -133,7 +133,9 @@ Technology not only brings the new things for us
         }.execute();
     }
 
-ส่งค่า latitude/longitude จาก Database เข้าไปใน Latlng เพื่อเก็บค่าใน MarkerOptions แล้วนำไป mark ที่ Google Maps
+ส่งค่า latitude/longitude จาก Database เข้าไปใน Latlng เพื่อเก็บค่าใน MarkerOptions แล้วนำไป 
+mark ที่ Google Maps
+
 LatLng latLng = new LatLng(Double.parseDouble(lat), Double.parseDouble(lng));
 mo.position(latLng);
 mMap.addMarker(mo);
