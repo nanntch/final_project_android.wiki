@@ -146,6 +146,9 @@ Technology not only brings the new things for us
             }
         }
     }
+
+รับ context กับ intent ออกมาเพื่อเอาค่าต่าง ๆ ตามสถานที่ที่ผู้ใช้เลือกออกมาแสดง เช่น 
+getAddress, getLatLng เป็นต้น
 ```
 
 - Google Maps Android API
