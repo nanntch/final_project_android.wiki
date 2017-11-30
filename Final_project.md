@@ -12,6 +12,8 @@ Technology not only brings the new things for us
 - Login ด้วย Facebook
 ```
 ไม่ต้องยุ่งยากในการจำชื่อหรือ password ใหม่ เพียงคลิกเดียวก็สามารถ Login เข้า Application ได้เลย
+ด้วยแนวคิดที่ว่า คนที่เข้าถึงเทคโนโลยีบางคนยังคงโหยหาความ analog อยู่บ้าง จึงทำให้เชื่อได้ว่าผู้ใช้จะต้องมี
+account Facebook อยู่แล้วแน่นอน
 ```
 
 - Post/Review ร้านหนังสืออิสระที่เราพบเจอได้
@@ -19,7 +21,9 @@ Technology not only brings the new things for us
 เก็บบันทึกร้านหนังสืออิสระที่พบเจอไว้ ด้วยการเพิ่มร้านหนังสือ(Add) โดยการระบุ
    1. ชื่อร้าน (ภายใน 50 ตัวอักษร)
    2. ความคิดเห็น (ภายใน 280 ตัวอักษร)
+      อาจเป็น comment, notic, text อะไรก็ได้ที่จะช่วยบันทึกความทรงจำดี ๆ ของร้านหนังสือแห่งนี้
    3. พิกัดของร้าน (Add Location)
+      สามารถระบุได้ทั้งตอนที่อยู่หน้าร้าน(Current location) และตอนที่อยู่ ณ ตำแหน่งอื่น
 จากนั้นจะสามารถลบ(Delete) หรือแก้ไข(Edit) ได้ตามใจชอบ โดยสามารถเลือกร้านที่ต้องการแก้ไข
 ได้จากลิสต์ของร้านหนังสืออิสระที่หน้าหลัก(Main Page)
 ```
@@ -27,79 +31,98 @@ Technology not only brings the new things for us
 - Add Location ร้านหนังสือที่เราพบเจอได้
 ```
 โดยการเลือกพิกัดจาก Google Maps เพื่อปักหมุดสถานที่นั้นไว้ในหน้าเพิ่มรายละเอียด(Add Detail Page) 
-ของร้านหนังสือจากนั้นในหน้าโชว์รายละเอียด(Show Detail Page) 
-**Feature เพิ่มเติมจาก Google maps** จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง Google Maps 
-เพื่อดูระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
+ของร้านหนังสือจากนั้น ๆ และในหน้าโชว์รายละเอียด(Show Detail Page) จะแสดงข้อมูล บ้านเลขที ถนน และอื่น ๆ
+**Feature เพิ่มเติมจาก Google maps** จะสามารถกดที่รูปภาพแผนที่เพื่อ link ไปยัง Google Maps
+เพื่อดูระยะทาง เส้นทาง การเดินทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
 ``` 
 
 - Find Nearby Libreria ค้นหาร้านหนังสือใกล้เคียงที่อยู่ของเราได้
 ```
-เมื่อกดปุ่มค้นหา(Find) ที่หน้าหลัก Application จะแสดงหน้าของ Google Maps ที่ถูกปักหมุดจากร้านหนังสือ
-ทั้งหมดในลิสต์สามารถบอกระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
+เมื่อกดปุ่มค้นหา(Find) ที่หน้าหลัก(Main) จะแสดงหน้าของ Google Maps ที่ถูกปักหมุดจากร้านหนังสือ
+ทั้งหมดในลิสต์ เราสามารถดูได้ว่าจากจุดที่เราอยู่นั้น ใกล้กับร้านหนังสือที่เราเคยพบหรือไม่
 **Feature เพิ่มเติมจาก Google maps** สามารถกดสถานที่ที่มาร์คไว้เพื่อ link ไปยัง Google Maps 
 เพื่อดูข้อมูล ระยะทาง เส้นทาง และรายละเอียดต่าง ๆ จากจุดที่เราอยู่และร้านหนังสือที่มาร์คไว้ได้
 ```
 
 - Share Post/Review & Location ของร้านหนังสือไปที่ Application อื่นที่มีอยู่ใน device ของผู้ใช้ได้
 ```
-เมื่อกดปุ่มแชร์(Share) ในหน้าโชว์รายละเอียด จะสามารถแชร์ข้อมูลในหน้านี้ไปสู่ Application อื่นได้
+เมื่อกดปุ่มแชร์(Share) ในหน้าโชว์รายละเอียด จะสามารถแชร์ข้อมูลในหน้านี้ไปสู่ Application อื่นที่มีในเครื่องได้
 ```
 
 
 ## User Interface
 ```อธิบาย user interface แต่ละหน้า``` <br>
 
+**Theme**
+```
+ในส่วนของการใช้สีจะออกไปในโทนเหลืองน้ำตาลซึ่งเป็นสีของหนังสือเก่า และตัวหนังสือเน้นการใช้สี basic ขาว/ดำ
+icon และปุ่มต่าง ๆ จะมีความสอดคล้องกันด้วยสีซึ่งก็จะเน้นสีเหลือง ส้ม น้ำตาล แดง เป็นสีหลัก ๆ
+```
+
 **Login Page**
 ![Login Page](https://www.picz.in.th/images/2017/11/30/Screenshot_1511626807.png)
 ```
-จัดวางให้ Logo ของ Application อยู่ด้านบนตรงกลางตามด้วยสโลแกนของ App ในบรรทัดต่อมา 
-เนื่องจากเป็นธีมหนังสือจึงต้องเว้นที่สำหรับสันหนังสือเข้ามา ทำให้แกนสมมาตรถูกเลื่อนไปด้านขวาเล็กน้อย 
-และจัดวางปุ่ม Login ให้ห่างลงมาเพื่อให้รู้ว่าแยกส่วนการทำงานกัน
+จัดวางให้ Logo ของ Application อยู่ด้านบนตรงกลางตามด้วยชื่อ "LIBRERIA" ใช้ตัวใหญ่เพื่อเน้นให้เห็นความสำคัญ
+และเป็นสโลแกนของ App ในบรรทัดต่อมา "Technology not only brings the new things to us" ใช้ตัวเล็ก
+เพื่อไม่ให้เด่นเกินชื่อ App และโลโก้ และจัดวางปุ่ม Login by Facebook ให้ห่างลงมาเพื่อให้รู้ว่าแยกส่วนการทำงานกัน
+เนื่องจากเป็นธีมหนังสือจึงต้องเว้นที่สำหรับสันหนังสือเข้ามาระยะหนึ่ง ทำให้แกนสมมาตรถูกเลื่อนไปด้านขวาเล็กน้อย
 ```
 
 **Logout Page**
 ![LogoutPage](https://www.picz.in.th/images/2017/11/30/Screenshot_1511627937.png)
 ```
-หลักการเดียวกันกับหน้า Login
+หลักการเดียวกันกับหน้า Login 
 ```
 
 **Main Page**
 ![Main Page](https://www.img.in.th/images/8b2aa18a7666370e9351cbdf7de033a0.png)
 ```
-จัดวางให้ลิสต์ของร้านหนังสือที่ผู้ใช้โพสต์เรียงลงไปตามลำดับเพิ่มเข้าไป แสดงลิสต์ที่กลางหน้าหลักเหมือน
+จัดวางให้ลิสต์ของร้านหนังสือที่ผู้ใช้โพสต์เรียงลงไปตามลำดับการเพิ่มเข้าไป แสดงลิสต์ที่กลางหน้าหลักเหมือน
 บัตรคำ เพื่อให้ง่ายต่อการกดเข้าไปดูรายละเอียด มีปุ่ม 3 ปุ่มที่ต่างการทำงานกันอยู่ข้างล่าง ประกอบไปด้วย
 (ซ้าย) ปุ่ม ADD ใช้ Metaphor: รูปหนังสือมี icon add(+) ความหมายคือเพิ่มร้านหนังสือที่เราพบลงไป
 (กลาง) ปุ่ม FIND Nearby ใช้ Metaphor: รูปแผนที่มี Mark ความหมายคือค้นหาร้านหนังสือที่เรามาร์คไว้
 ภายในบริเวณใกล้เคียงที่เราอยู่
-(ขวา) ปุ่ม LOG OUT ใช้ Metaphor: รูปลูกศรชี้ออกจากประตู ความหมายคืออกจากระบบ
+(ขวา) ปุ่ม LOG OUT ใช้ Metaphor: รูปลูกศรชี้ออกจากประตู ความหมายคือออกจากระบบ
 ```
 
 **Add Detail**
 ![Add Detail1](https://www.img.in.th/images/d57a595848c5b67d8e1664c12554b8f1.png)
-![Add Detail2](https://www.picz.in.th/images/2017/11/30/Screenshot_1511626862.png) <br>
+![Add Detail2](https://www.picz.in.th/images/2017/11/30/Screenshot_1511626862.png)
 ```
-จัดวางให้ผู้ใช้กรอกตามลำดับ คือกรอกชื่อร้านหนังสือ ความคิดเห็นหรือเตือนความจำ จากนั้นให้ระบุพิกัด
-ของร้านว่าอยู่ที่ใดใน Google Maps เป็นอันเสร็จสิ้นการกรอกข้อมูลเพื่อเพิ่มเข้าสู่ลิสต์ 
+ตกแต่ง Header ของหน้าเพิ่มรายละเอียด(Add Detail) ด้วยสัญลักษณ์ Bookmark ซึ่งเป็นการคั่นหนังสือ
+แถมด้วยรูปดินสอที่มีความหมายในแนวแก้ไข ทำให้ผู้ใช้รู้ว่าเป็นหน้าสำหรับแก้ไขหรือเพิ่มรายละเอียด
+จัดวางให้ผู้ใช้กรอกตามลำดับ 
+1. Libreria Name: ชื่อร้านหนังสือ มีตัวเลขคอยนับว่าเหลือตัวอักษรอีกเท่าไหร่ 
+2. Comment: ความคิดเห็นหรือเตือนความจำ มีตัวเลขคอยนับว่าเหลือตัวอักษรอีกเท่าไหร่
+3. ให้ระบุพิกัด เพื่อจะได้มีข้อมูลมาแสดงที่ช่อง place of Libreria และ Latitude/Longitude
+ผู้ใช้ไม่จำเป็นต้องจำเลขที่บ้านหรือค้นหาพิิกัดมาเติมเพราะหากกดปุ่ม Add Location จะสามารถระบุพิกัด
+พื้นที่นั้น ๆ ได้เลย ข้อมูลจาก Google Maps จะแสดงแทนที่คำในช่องทั้งสอง เป็นอันเสร็จสิ้นการกรอกข้อมูล
+เพื่อเพิ่มเข้าสู่ลิสต์ หากกรอกข้อมูลไม่ครบจะมีการเตือนเพื่อให้ผู้ใช้ทำงานให้ถูกต้อง
 มีปุ่ม 3 ปุ่มที่ต่างการทำงานกันอยู่ข้างล่าง ประกอบไปด้วย
 (ซ้าย) ปุ่ม SAVE ใช้ Metaphor: รูปหนังสือมี icon add(+) ความหมายคือบันทึกร้านหนังสือนี้ไว้
 (กลาง) ปุ่ม Add Location ใช้ Metaphor: รูปเสาอากาศ ความหมายคือให้เลือกพิกัดของร้านหนังสือ
 (ขวา) ปุ่ม DELETE ใช้ Metaphor: รูปหนังสือมี icon minus(-) ความหมายคือลบร้านหนังสือนี้ทิ้งไป
+ด้วยแนวคิดที่ว่า ธรรมชาติของมนุษย์มักคาดเดาตามสิ่งที่เคยเกิดขึ้น ในกรณีนี้จึงจัดปุ่ม save ไว้ทางซ้าย
+อ้างอิงจาก MS office
 ```
 
 **Show Detail**
 ![Show Detail](https://www.img.in.th/images/3d28f6154735bc8f820a0285af7af723.png) <br>
 ```
-จัดวางเรียงตามหัวข้อที่ผู้ใช้กรอกในหน้าก่อนหน้า แยกหัวข้อและเนื้อหาด้วยการเน้นที่หัวข้อและย่อหน้าที่เนื้อหา 
-พื้นที่ที่เหลือจะแสดงแผนที่ตามสถานที่ที่กรอกไว้ มี 2 ปุ่มที่ต่างการทำงานกันอยู่ข้างล่าง ประกอบไปด้วย
+จัดวางเรียงตามหัวข้อที่ผู้ใช้กรอกในหน้าก่อนหน้า แยกหัวข้อและเนื้อหาด้วยการเน้นที่หัวข้อและย่อหน้าที่เนื้อหา
+Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจาก Google Maps ตามสถานที่ที่กรอกไว้
+มี 2 ปุ่มที่ต่างการทำงานกันอยู่ข้างล่าง ประกอบไปด้วย
 (ซ้าย) ปุ่ม SHARE ใช้ Metaphor: รูปเครือข่าย ความหมายคือการแชร์ข้อมูลออกไป
 (ขวา) ปุ่ม Edit ใช้ Metaphor: รูปดินสอ ความหมายคือการแก้ไขข้อมูล
+ด้วยแนวคิดที่ว่าคนส่วนมากถนัดขวาจึงจัดให้ function ที่น่าจะถูกเรียกใช้งานบ่อยอยู่ขวาเช่นกัน
 ```
 
 **Find Nearby**
 ![Map](https://www.img.in.th/images/c5611e1f65acad80904c9f0dbc43026c.png)
 ```
 เป็นหน้าที่จำลอง Google Maps มาไว้ที่ App สามารถปรับโหมดแผนที่ได้ที่มุมบนขวา และกลับสู่หน้าหลัก
-ได้ที่เครื่องหมายกลับ(วงเล็บเปิด)
+ได้ที่เครื่องหมายกลับไปหน้าก่อนหน้า(วงเล็บเปิด)
+ตัวหนังสือและ icon ใช้โทนสีดำเพื่อให้มีความ contrast กับพื้นหลังสร้างความโดดเด่น
 ```
 
 
@@ -110,12 +133,17 @@ Technology not only brings the new things for us
 
 - Facebook API
 ```java
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_front_cover);
+
         loginButton = findViewById(R.id.login_button);
         loginButton.setReadPermissions("email", "public_profile");
 
+        //callbacks into the FacebookSdk from onActivityResult() method
         callbackManager = CallbackManager.Factory.create();
-        loginButton.registerCallback(callbackManager, 
-                                      new FacebookCallback<LoginResult>() {
+        loginButton.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
             @Override
             public void onSuccess(LoginResult loginResult) {
                 String userid = loginResult.getAccessToken().getUserId();
@@ -125,6 +153,26 @@ Technology not only brings the new things for us
                 startActivityForResult(intent, 999);
                 finish();
             }
+
+            @Override
+            public void onCancel() {
+            }
+
+            @Override
+            public void onError(FacebookException error) {
+
+            }
+        });
+    }
+
+ใน method onCreate() เราเรียก loginButton ซึ่งเป็น Widget จาก Facebook api
+มาเพื่อ setReadPermissions ว่าเราจะขออะไรจาก Facebook บ้างในกรณีนี้คือ email & public profile
+ในกรณีที่จะนำค่าไปใช้ จะใช้ GraphRequest แต่ใน App นี้เราต้องการเพียง AccessToken เท่านั้น
+กล่าวคือต้องการแค่การ login/logout ด้วยบัญชีผู้ใช้ facebook เท่านั้น
+จากนั้นทำการ callbackManager เพื่อเรียกไปยัง FacebookSdk จาก onActivityResult() method
+การ registerCallback คือการลงทะเบียนการ login ครั้งเดียว ทำให้ผู้ใช้ไม่จำเป็นต้อง login ทุกครั้งหาก
+จะใช้งาน Application จะไม่มีการ login จนกว่าจะ logout
+
 ```
 
 
@@ -147,8 +195,9 @@ Technology not only brings the new things for us
         }
     }
 
-รับ context กับ intent ออกมาเพื่อเอาค่าต่าง ๆ ตามสถานที่ที่ผู้ใช้เลือกออกมาแสดง เช่น 
-getAddress, getLatLng เป็นต้น
+ใน onActivityResult() method จะรับ context กับ intent ออกมาจาก place picker เพื่อเอาค่าต่าง ๆ 
+ตามสถานที่ที่ผู้ใช้เลือกออกมาแสดง ในกรณีนี้จะใช้เพียง getAddress, getLatLng
+นอกจากนี้ยังสามารถ get ได้อีก เช่น getLocale, getName, getPriceLevel, getPlaceType เป็นต้น
 ```
 
 - Google Maps Android API
@@ -173,8 +222,10 @@ getAddress, getLatLng เป็นต้น
                     String lat = listLatLng[0].substring(1);
                     String lng = listLatLng[1].substring(0,listLatLng[1].length()-1);
                     //set new LatLng
-                    LatLng latLng = new LatLng(Double.parseDouble(lat), 
-                                                Double.parseDouble(lng));
+                    LatLng latLng = new LatLng(Double.parseDouble(lat), Double.parseDouble(lng));
+                    //Add for upgrade map
+                    mo.icon(BitmapDescriptorFactory.fromResource(R.mipmap.place6));
+
                     mo.position(latLng);
                     mo.title(l.getName());
                     mo.snippet(l.getLocation());
@@ -183,9 +234,8 @@ getAddress, getLatLng เป็นต้น
             }
         }.execute();
     }
-
-ส่งค่า latitude/longitude จาก Database เข้าไปใน Latlng เพื่อเก็บค่าใน MarkerOptions แล้วนำไป 
-mark ที่ Google Maps
+ใน LoadList() method จะ findAll() ทุกลิสต์ออกมาเพื่อส่งค่า latitude/longitude จาก Database 
+เข้าไปใน Latlng เพื่อเก็บค่าใน MarkerOptions แล้วนำไป mark ที่ Google Maps
 
 LatLng latLng = new LatLng(Double.parseDouble(lat), Double.parseDouble(lng));
 mo.position(latLng);
@@ -195,6 +245,7 @@ mMap.addMarker(mo);
 ## Link
 * VID นำเสนอผล
 * ไฟล์ APK
+[Libreria APK](https://github.com/nanntch/final_project_android/tree/master/Libreria)
 
 ## Testing
 * ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
