@@ -59,8 +59,8 @@ account Facebook อยู่แล้วแน่นอน
 icon และปุ่มต่าง ๆ จะมีความสอดคล้องกันด้วยสีซึ่งก็จะเน้นสีเหลือง ส้ม น้ำตาล แดง เป็นสีหลัก ๆ
 ```
 
-**Login Page**
-![Login Page](https://www.picz.in.th/images/2017/11/30/Screenshot_1511626807.png)
+**Login/Logout Page**
+![Login/Logout Page](https://www.picz.in.th/images/2017/12/04/Cover.png)
 ```
 จัดวางให้ Logo ของ Application อยู่ด้านบนตรงกลางตามด้วยชื่อ "LIBRERIA" ใช้ตัวใหญ่เพื่อเน้นให้เห็นความสำคัญ
 และเป็นสโลแกนของ App ในบรรทัดต่อมา "Technology not only brings the new things to us" ใช้ตัวเล็ก
@@ -68,14 +68,8 @@ icon และปุ่มต่าง ๆ จะมีความสอดค�
 เนื่องจากเป็นธีมหนังสือจึงต้องเว้นที่สำหรับสันหนังสือเข้ามาระยะหนึ่ง ทำให้แกนสมมาตรถูกเลื่อนไปด้านขวาเล็กน้อย
 ```
 
-**Logout Page**
-![LogoutPage](https://www.picz.in.th/images/2017/11/30/Screenshot_1511627937.png)
-```
-หลักการเดียวกันกับหน้า Login 
-```
-
 **Main Page**
-![Main Page](https://www.img.in.th/images/8b2aa18a7666370e9351cbdf7de033a0.png)
+![Main Page](https://www.picz.in.th/images/2017/12/04/Main.png)
 ```
 จัดวางให้ลิสต์ของร้านหนังสือที่ผู้ใช้โพสต์เรียงลงไปตามลำดับการเพิ่มเข้าไป แสดงลิสต์ที่กลางหน้าหลักเหมือน
 บัตรคำ เพื่อให้ง่ายต่อการกดเข้าไปดูรายละเอียด มีปุ่ม 3 ปุ่มที่ต่างการทำงานกันอยู่ข้างล่าง ประกอบไปด้วย
@@ -86,8 +80,7 @@ icon และปุ่มต่าง ๆ จะมีความสอดค�
 ```
 
 **Add Detail**
-![Add Detail1](https://www.img.in.th/images/d57a595848c5b67d8e1664c12554b8f1.png)
-![Add Detail2](https://www.picz.in.th/images/2017/11/30/Screenshot_1511626862.png)
+![Add Detail](https://www.picz.in.th/images/2017/12/04/Add.png)
 ```
 ตกแต่ง Header ของหน้าเพิ่มรายละเอียด(Add Detail) ด้วยสัญลักษณ์ Bookmark ซึ่งเป็นการคั่นหนังสือ
 แถมด้วยรูปดินสอที่มีความหมายในแนวแก้ไข ทำให้ผู้ใช้รู้ว่าเป็นหน้าสำหรับแก้ไขหรือเพิ่มรายละเอียด
@@ -107,7 +100,7 @@ icon และปุ่มต่าง ๆ จะมีความสอดค�
 ```
 
 **Show Detail**
-![Show Detail](https://www.img.in.th/images/3d28f6154735bc8f820a0285af7af723.png) <br>
+![Show Detail](https://www.picz.in.th/images/2017/12/04/Show.png)
 ```
 จัดวางเรียงตามหัวข้อที่ผู้ใช้กรอกในหน้าก่อนหน้า แยกหัวข้อและเนื้อหาด้วยการเน้นที่หัวข้อและย่อหน้าที่เนื้อหา
 Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจาก Google Maps ตามสถานที่ที่กรอกไว้
@@ -118,10 +111,9 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 ```
 
 **Find Nearby**
-![Map](https://www.img.in.th/images/c5611e1f65acad80904c9f0dbc43026c.png)
+![Map](https://www.picz.in.th/images/2017/12/04/FindNearby.png)
 ```
-เป็นหน้าที่จำลอง Google Maps มาไว้ที่ App สามารถปรับโหมดแผนที่ได้ที่มุมบนขวา และกลับสู่หน้าหลัก
-ได้ที่เครื่องหมายกลับไปหน้าก่อนหน้า(วงเล็บเปิด)
+เป็นหน้าที่จำลอง Google Maps มาไว้ที่ App สามารถปรับโหมดแผนที่ได้ที่มุมบนขวา
 ตัวหนังสือและ icon ใช้โทนสีดำเพื่อให้มีความ contrast กับพื้นหลังสร้างความโดดเด่น
 ```
 
@@ -240,12 +232,11 @@ mMap.addMarker(mo);
 ```
 
 ## Link
-* VID นำเสนอผลงาน
+* VID นำเสนอผลงาน <br>
 [Monkey Test](https://youtu.be/N6HO3S-xxHs) <br>
 [Present Application](https://youtu.be/SzxcuZ9Axqg) <br>
+[Application Review](https://youtu.be/POqsDwUKMGs) <br>
+Specail Thank: Ms.Prapapon kumnadee
 
 * ไฟล์ APK
 [Libreria APK](https://drive.google.com/file/d/1P-j9dbynVxZw_m6KFO0EjQr7pdTnN2vz/view?usp=sharing)
-
-## Testing
-* ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
