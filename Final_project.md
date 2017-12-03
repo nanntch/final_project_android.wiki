@@ -127,9 +127,6 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 
 
 ## API
-- ชื่อ URL ของ
-- ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
-- ตัวอย่างของ response ของ API
 
 - Facebook API
 ```java
@@ -243,9 +240,12 @@ mMap.addMarker(mo);
 ```
 
 ## Link
-* VID นำเสนอผล
+* VID นำเสนอผลงาน
+[Monkey Test](https://youtu.be/N6HO3S-xxHs) <br>
+[Present Application](https://youtu.be/SzxcuZ9Axqg) <br>
+
 * ไฟล์ APK
-[Libreria APK](https://github.com/nanntch/final_project_android/tree/master/Libreria)
+[Libreria APK](https://drive.google.com/file/d/1P-j9dbynVxZw_m6KFO0EjQr7pdTnN2vz/view?usp=sharing)
 
 ## Testing
 * ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
