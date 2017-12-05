@@ -7,6 +7,8 @@ Technology not only brings the new things for us
 มาร่วมเก็บความทรงจำ ร้านหนังสืออิสระที่ใช่ ร้านหนังสือไตล์ที่ชอบ กับ Libreria
 ```
 
+[Play Store](https://play.google.com/store/apps/details?id=kmitl.natcha58070069.com.libreria) <br>
+
 
 ## Function of Libreria
 - Login ด้วย Facebook
@@ -240,3 +242,7 @@ Specail Thank: Ms.Prapapon kumnadee
 
 * ไฟล์ APK <br>
 [Libreria APK](https://drive.google.com/file/d/1P-j9dbynVxZw_m6KFO0EjQr7pdTnN2vz/view?usp=sharing)
+
+
+## Test
+![Test](https://www.picz.in.th/images/2017/12/05/fullCoverage.png)
