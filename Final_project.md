@@ -252,5 +252,6 @@ Specail Thank: Ms.Prapapon kumnadee
 
 ## Test
 ![Test](https://www.picz.in.th/images/2017/12/06/fullCoverage1.png)
-* 08/12/2017 เคย run ได้แบบนี้ แต่เมื่อคืนใช้คำสั่งเดิมกับโค้ดเดิมไม่สามารถรันได้ค่ะ fullCoverage ออกมาไม่ได้ ได้แต่ unit test
+*8/12/2017
+![UITest](https://www.picz.in.th/images/2017/12/08/fullCoverage2.png)
 ![UnitTest](https://www.picz.in.th/images/2017/12/08/unit1.png)
