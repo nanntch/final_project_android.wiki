@@ -125,9 +125,6 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 
 - Facebook API
 ```java
-input to api: loginResult
-response from api: getAccessToken(), getUserId()
-
         @Override
         protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -172,9 +169,6 @@ response from api: getAccessToken(), getUserId()
 
 - Google Places API for Android
 ```java
-input to api: 
-response from api: place, address, latlngAdd
-
  /*onActivityReault
     * get data of selected place and show with Text view
     * - address
@@ -199,9 +193,6 @@ response from api: place, address, latlngAdd
 
 - Google Maps Android API
 ```java
-input to api: Double.parseDouble(lat), Double.parseDouble(lng)
-response from api: LatLng latLng, mo
-
 /*Load data from DB and get lat/lng for mark libreria in list
     * Because value of Place Picker getlatlng is String format "(xxx,xxx)"
     * So that split, substring and parseDouble for lat/lng value*/
@@ -242,8 +233,8 @@ response from api: LatLng latLng, mo
 ## Link
 * VID นำเสนอผลงาน <br>
 [Monkey Test](https://youtu.be/N6HO3S-xxHs) <br>
-[Present Application](https://youtu.be/SzxcuZ9Axqg) <br>
-[Application Review](https://youtu.be/POqsDwUKMGs) <br>
+[Present Application](https://youtu.be/WYrHWYqyVEo) <br>
+[Application Review](https://youtu.be/9fCy3WpDkKc) <br>
 Specail Thank: Ms.Prapapon kumnadee
 
 * ไฟล์ APK <br>
