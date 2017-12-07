@@ -48,12 +48,12 @@ account Facebook อยู่แล้วแน่นอน
 
 - Share Post/Review & Location ของร้านหนังสือไปที่ Application อื่นที่มีอยู่ใน device ของผู้ใช้ได้
 ```
-เมื่อกดปุ่มแชร์(Share) ในหน้าโชว์รายละเอียด จะสามารถแชร์ข้อมูลในหน้านี้ไปสู่ Application อื่นที่มีในเครื่องได้
+เมื่อกดปุ่มแชร์(Share) ในหน้าโชว์รายละเอียด จะสามารถแชร์ข้อมูลในหน้านี้(Screenshot without button)
+ไปสู่ Application อื่นที่มีในเครื่องได้
 ```
 
 
 ## User Interface
-```อธิบาย user interface แต่ละหน้า``` <br>
 ![prototype](https://www.img.in.th/images/91d1fcc5505368174a732deabbc9c566.png)
 
 **Theme**
@@ -87,8 +87,8 @@ icon และปุ่มต่าง ๆ จะมีความสอดค�
 ```
 ตกแต่ง Header ของหน้าเพิ่มรายละเอียด(Add Detail) ด้วยสัญลักษณ์ Bookmark ซึ่งเป็นการคั่นหนังสือ
 แถมด้วยรูปดินสอที่มีความหมายในแนวแก้ไข ทำให้ผู้ใช้รู้ว่าเป็นหน้าสำหรับแก้ไขหรือเพิ่มรายละเอียด
-จัดวางให้ผู้ใช้กรอกตามลำดับ 
-1. Libreria Name: ชื่อร้านหนังสือ มีตัวเลขคอยนับว่าเหลือตัวอักษรอีกเท่าไหร่ 
+จัดวางให้ผู้ใช้กรอกตามลำดับ
+1. Libreria Name: ชื่อร้านหนังสืออิสระ มีตัวเลขคอยนับว่าเหลือตัวอักษรอีกเท่าไหร่ 
 2. Comment: ความคิดเห็นหรือเตือนความจำ มีตัวเลขคอยนับว่าเหลือตัวอักษรอีกเท่าไหร่
 3. ให้ระบุพิกัด เพื่อจะได้มีข้อมูลมาแสดงที่ช่อง place of Libreria และ Latitude/Longitude
 ผู้ใช้ไม่จำเป็นต้องจำเลขที่บ้านหรือค้นหาพิิกัดมาเติมเพราะหากกดปุ่ม Add Location จะสามารถระบุพิกัด
@@ -125,6 +125,9 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 
 - Facebook API
 ```java
+input to api: loginResult
+response from api: getAccessToken(), getUserId()
+
         @Override
         protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -164,12 +167,14 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 จากนั้นทำการ callbackManager เพื่อเรียกไปยัง FacebookSdk จาก onActivityResult() method
 การ registerCallback คือการลงทะเบียนการ login ครั้งเดียว ทำให้ผู้ใช้ไม่จำเป็นต้อง login ทุกครั้งหาก
 จะใช้งาน Application จะไม่มีการ login จนกว่าจะ logout
-
 ```
 
 
 - Google Places API for Android
 ```java
+input to api: 
+response from api: place, address, latlngAdd
+
  /*onActivityReault
     * get data of selected place and show with Text view
     * - address
@@ -194,6 +199,9 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
 
 - Google Maps Android API
 ```java
+input to api: Double.parseDouble(lat), Double.parseDouble(lng)
+response from api: LatLng latLng, mo
+
 /*Load data from DB and get lat/lng for mark libreria in list
     * Because value of Place Picker getlatlng is String format "(xxx,xxx)"
     * So that split, substring and parseDouble for lat/lng value*/
@@ -226,12 +234,9 @@ Latitude/Longitude ถูกแทนที่ด้วยรูปภาพจ�
             }
         }.execute();
     }
+
 ใน LoadList() method จะ findAll() ทุกลิสต์ออกมาเพื่อส่งค่า latitude/longitude จาก Database 
 เข้าไปใน Latlng เพื่อเก็บค่าใน MarkerOptions แล้วนำไป mark ที่ Google Maps
-
-LatLng latLng = new LatLng(Double.parseDouble(lat), Double.parseDouble(lng));
-mo.position(latLng);
-mMap.addMarker(mo);
 ```
 
 ## Link
